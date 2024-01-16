@@ -5,3 +5,5 @@ Items:
 * Regalia - 9 make one Zemi
 * Diamond Remnant - Diamond tools, armor and tridents craft into 1-2 of these. 
 * Compress Diamond - Result of crafting four Diamond Remnant
+* Crate Key - Can be purchased for $100 and is used to open crates
+* Zen - Used to purchase more uncommon items, can be obtained from crates, gens, or kills.
