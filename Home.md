@@ -4,12 +4,12 @@
 * :happy:
 * :sus:
 * :nerd:
-* :sob:
+* :<zero-width space>sob:
 * :laugh:
-* :cool:
+* :<zero-width space>cool:
 * :spicy:
 * :sheesh:
-* :angel:
+* :<zero-width space>angel:
 * :yeehaw:
 * :<zero-width space>skull:
 * :pepeevil:
@@ -21,8 +21,8 @@
 * :point:
 * :sneeze:
 * :nauseous:
-* :rofl:
-* :tongue:
+* :<zero-width space>rofl:
+* :<zero-width space>tongue:
 * :stare:
 ## Unicode Emojis:
 Unicode Emojis for now will be defined by their HEX code. You can use this website to convert it into a copyable character. Once you do that you are able to paste it in game and the icon will show up.
