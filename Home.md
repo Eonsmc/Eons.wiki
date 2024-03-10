@@ -27,3 +27,4 @@
 ## Unicode Emojis:
 Unicode Emojis for now will be defined by their HEX code. You can use [this website](https://unicodelookup.com) to convert it into a copyable character. Once you do that you are able to paste it in game and the icon will show up. For ranges of emojis, such as faces, their decimal code will be used.
 * 0xE10a 
+[test](#){ .md-button }
