@@ -26,3 +26,4 @@
 * :stare:
 ## Unicode Emojis:
 Unicode Emojis for now will be defined by their HEX code. You can use [this website](https://unicodelookup.com) to convert it into a copyable character. Once you do that you are able to paste it in game and the icon will show up.
+* 
