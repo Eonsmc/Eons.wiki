@@ -11,7 +11,7 @@
 * :sheesh:
 * :angel:
 * :yeehaw:
-    * :skull:
+* :<zero-width space>skull:
 * :pepeevil:
 * :bigbrain:
 * :what:
